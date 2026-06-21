@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+ }
+
+body {
+    background-color: #0d0a46;
+   
+}
+
+
+header {
+   
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+   margin: 2rem auto;
+   max-width: 1200px;
+ }
+
+.navigation ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.navigation a :hover {
+    text-decoration: none;
+    color: #140202;
+    
+}
+
+
+hr{
+    margin: 2rem auto;
+    max-width: 1200px;
+    border: 1px solid #efdfe4;
+    opacity: 100%;
+ 
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+.arrow    {
+    position: absolute;
+    transform: translatex(-5 .5rem); transform: translatey(1.5rem);
+}
+
+.herosub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.name {
+    font-size: 4rem;
+    color: #f2faff;
+}
+
+.title {
+    font-size: 4rem;
+    color: #0cdbf2;
+    font-weight: 500;
+}
+
+.heroBtns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.hireme {
+    text-decoration: none;
+    color: #f2faff;
+    background-color: #0cdbf2;
+    padding: 0.5rem 1.5rem;
+    border-radius: 24px;
+    font-size: 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+
+.cv {
+    text-decoration: none;
+    color: #f2faff;
+    background-color: #0cdbf2;
+    padding: 0.5rem 1.5rem;
+    border-radius: 24px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    backdrop-filter: blur(4px);
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+
+}
+
+.aboutme {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+    gap: 10rem;
+}
+.textcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.texttitle {
+    font-size: 4rem;
+    color: #3d82ad;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+}
+ .aboutname {
+    color: #ffffff;
+    font-weight: 500;
+}
+ .abouttitle::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #0cdbf2;
+ }
+
+
+    .aboutmepar {
+    font-size: 1.5rem; 
+    color: #0df2b1;
+    line-height: 2rem;
+    text-align: justify;
+}
+
+.works {
+    background-image: url("assets/github (1).svg");
+    padding: 10rem 10rem;
+    margin: 5rem 0rem;
+}
+.workscontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+.projecttitle {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: left;
+    font-size: 2rem;
+}
+.works ul {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    margin-top: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.works li {
+   border: 1px solid #0cdbf2;
+    border-radius: 16px;
+    background-color: rgb(80, 100, 102);
+    padding: 1rem 4rem;
+    backdrop-filter: blur(4px);
+}
+.works li img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 16px;
+    transition: transform 0.2s;
+}
+
+.works li img:hover {
+    transform: scale(1.3);
+
+}
+.contactcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: space-around;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.contacttitle {
+    font-size: 2rem;
+    color: #12e4af;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+    margin-bottom: 10px;
+
+}
+.contact h3 , .contact p {
+    font-size: 1.5rem;
+    color: #f2faff;
+    text-align: center;
+}
+.emailandphone {
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+}
+.socialmedia {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+}
+.socialmedia a {
+    text-decoration: none;
+    color: #f2faff;
+    background-color: rgba(57, 62, 70, 0.5);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    backdrop-filter: blur(4px);
+    padding:  1rem;
+    justify-content: center;
+}
+.socialmedia a:hover {
+    background-color: rgba(57, 62, 70, 0.8);
+    transform: scale(1.1);
+}
+socialmedia a img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #0d0a46;
+    color: #f2faff;
+    font-size: 1rem;
+    text-align: center;
+}
+@media (max-width: 1023px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .aboutme {
+        flex-direction: column;
+        text-align: center;
+    }
+    .emailandphone {
+        flex-direction: column;
+        gap: 1rem;
+    }
+   
+    header {
+        margin-left: 1rem ;
+        margin-right: 1rem ;
+    }
+    .works {
+        padding: 5rem 1rem;
+    }
+
+    .heroimg {
+        width: 400px;
+    }
+
+    .name {
+        font-size: 2.5rem;
+    }
+
+    .arrow {
+        display: none;
+    }
+
+   .textcontainer {
+        align-items: center;
+        margin: 0rem 5rem;
+        gap: 1rem;
+    }
+    .aboutname, .abouttitle {
+       font-size: 2rem;
+    }
+    
+    .LIGHT {
+        WIDTH: 60PX;
+    }
+ 
+    .aboutmeimg {
+        width: 400px;
+    }
+    .works {
+        padding: 0;
+    }
+
+    .workscontainer {
+        padding: 5rem 0rem;
+        gap: 3rem;
+    }
+    .projecttitle {
+        margin-left: 1rem;
+    }
+    .works ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .contactcontainer {
+     margin: 10rem 5rem;
+     gap: 3rem;
+    }
+
+    .contact {
+        gap: 1rem;
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+
+    }
+
+
+
+
+
+
+
+
+
+
+    
+
+
+}
